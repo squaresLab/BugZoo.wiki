@@ -4,6 +4,6 @@ Before attempting to repair a particular PHP bug within the repository, you must
 
 ### Compilation
 
-For now, patches are compiled using the "compile.pl" script, which accepts a single parameter, specifying the path to the executable in the candidate's directory.
+For now, patches are compiled using the `compile.pl` script, which accepts a single parameter, specifying the path to the executable in the candidate's directory.
 
 ### Test Harness
