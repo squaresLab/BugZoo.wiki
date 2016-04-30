@@ -8,6 +8,8 @@ For now, patches are compiled using the `compile.pl` script, which accepts a sin
 
 ### Test Harness
 
+The front-facing test harness is provided by `test.sh`, which accepts the location of a PHP executable for a candidate patch, together with a test case name. This shell script matches the name of the provided test case with a numbered test case from PHP unit tests. The location of the executable is passed together with this test number to `test.pl`, which finds the location of the PHP test file for the particular test, and makes the call to the PHP executable.
+
 ```
 ./test.sh candidate/php p1
 ```
