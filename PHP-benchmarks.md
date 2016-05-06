@@ -1,6 +1,6 @@
 ### Preparation
 
-Before attempting to repair a particular PHP bug within the repository, you must execute its `prepare.sh` script. This script will unpack the PHP source files to that directory, before executing `configure`, so that candidate patches are ready to be compiled on the target machine.
+Before attempting to repair a particular PHP bug within the repository, you must execute its `prepare.sh` script. This script will unpack the PHP source files to that directory, before executing `configure` with the appropriate, so that candidate patches are ready to be compiled on the target machine, as 32-bit executables.
 
 * In order to compile on more modern machines using `libxml2-2.9.0` or greater, a [patch](https://mail.gnome.org/archives/xml/2012-August/msg00028.html) is installed by `prepare.sh`.
 
