@@ -36,3 +36,10 @@ Compiles successfully, but fails to find `libncurses.so.5`.
 
 ## gzip
 Fails to build from a freshly created source, seemingly due to aclocal incompatibilities. The original ManyBugs gzip scripts will fail to replicate outside the ManyBugs VM, due to an absolute path in `tests/Makefile`. A fix for this behaviour is provided in `prepare.sh`, which should allow the test suite to execute correctly on your machine.
+
+## libtiff
+
+```
+git clone https://github.com/vadz/libtiff
+git reset --hard COMMIT-ID
+```
