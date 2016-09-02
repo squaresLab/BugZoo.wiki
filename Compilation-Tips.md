@@ -26,3 +26,5 @@ libtool: link: gcc -shared  -fPIC -DPIC  .libs/assert.o .libs/compat.o .libs/err
 cd gfxlib2
 ./configure --host=i686-linux-pc-gnu "CFLAGS=-m32" "CXXFLAGS=-m32" "LDFLAGS=-m32"
 ```
+
+Compiles successfully, but fails to find `libncurses.so.5`.
