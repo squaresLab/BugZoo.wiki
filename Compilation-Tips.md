@@ -23,6 +23,11 @@ libtool: link: gcc -shared  -fPIC -DPIC  .libs/assert.o .libs/compat.o .libs/err
 ## fbc
 
 ```
+svn co https://fbc.svn.sourceforge.net/svnroot/fbc/trunk/FreeBASIC fbc
+cd fbc
+svn update -r COMMIT-ID
+```
+```
 cd gfxlib2
 ./configure --host=i686-linux-pc-gnu "CFLAGS=-m32" "CXXFLAGS=-m32" "LDFLAGS=-m32"
 ```
