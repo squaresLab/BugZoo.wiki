@@ -19,3 +19,10 @@ libtool: link: gcc -shared  -fPIC -DPIC  .libs/assert.o .libs/compat.o .libs/err
 /usr/bin/ld: mpn/.libs/invert_limb.o: relocation R_X86_64_PC32 against protected symbol `__gmpn_invert_limb_table' can not be used when making a shared object
 /usr/bin/ld: final link failed: Bad value
 ```
+
+## fbc
+
+```
+cd gfxlib2
+./configure --host=i686-linux-pc-gnu "CFLAGS=-m32" "CXXFLAGS=-m32" "LDFLAGS=-m32"
+```
