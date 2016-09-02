@@ -33,3 +33,6 @@ cd gfxlib2
 ```
 
 Compiles successfully, but fails to find `libncurses.so.5`.
+
+## gzip
+Fails to build from a freshly created source.
