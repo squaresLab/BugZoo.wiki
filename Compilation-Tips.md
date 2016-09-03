@@ -28,6 +28,9 @@ cd fbc
 svn update -r COMMIT-ID
 ```
 ```
+./install.sh -u
+
+pushd src/compiler/obj/linux
 cd gfxlib2
 ./configure --host=i686-linux-pc-gnu "CFLAGS=-m32" "CXXFLAGS=-m32" "LDFLAGS=-m32"
 ```
