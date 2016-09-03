@@ -38,6 +38,18 @@ Compiles successfully, but fails to find `libncurses.so.5`.
 Fails to build from a freshly created source, seemingly due to aclocal incompatibilities. The original ManyBugs gzip scripts will fail to replicate outside the ManyBugs VM, due to an absolute path in `tests/Makefile`. A fix for this behaviour is provided in `prepare.sh`, which should allow the test suite to execute correctly on your machine.
 
 ## libtiff
+A few of the libtiff benchmarks fail to build on modern systems due to libtool incompatibilities. To get around this, the following commands can be executed:
+
+```
+grep "ACLOCAL_AMFLAGS" . -r
+rm -f aclocal.m4
+aclocal
+libtoolize --force --copy
+automake --add-missing
+autoreconf
+./configure
+make
+```
 
 ```
 git clone https://github.com/vadz/libtiff
