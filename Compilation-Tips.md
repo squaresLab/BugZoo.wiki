@@ -41,7 +41,10 @@ Fails to build from a freshly created source, seemingly due to aclocal incompati
 A few of the libtiff benchmarks fail to build on modern systems due to libtool incompatibilities. To get around this, the following commands can be executed:
 
 ```
-grep "ACLOCAL_AMFLAGS" . -r
+cd src
+sed -i "s#ACLOCAL_AMFLAGS = -I ./m4#ACLOCAL_AMFLAGS = -I m4#g" Makefile.in
+sed -i "s#ACLOCAL_AMFLAGS = -I ./m4#ACLOCAL_AMFLAGS = -I m4#g" Makefile.am
+sed -i "s#ACLOCAL_AMFLAGS = -I ./m4#ACLOCAL_AMFLAGS = -I m4#g" Makefile
 rm -f aclocal.m4
 aclocal
 libtoolize --force --copy
