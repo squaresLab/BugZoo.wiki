@@ -24,6 +24,10 @@ Test suite generator needs to be adapted to take into account calls to test scri
 **PROBLEM:** Scripts rely on directory structure to match "$experiment_root/gzip".
 
 ```
+echo ">>>>>>>>running test 10"
+../source/allfile ../inputs/gzdir/file9.z -d  > ../outputs/test10 2>&1
+../testplans.alt/testscripts/cpoptd.sh
+
 >>>>>>>>running test 10
 mv: cannot stat '/experiment/inputs/gzdir/file9': No such file or directory
 ```
