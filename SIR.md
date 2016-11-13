@@ -21,8 +21,6 @@
 
 Test suite generator needs to be adapted to take into account calls to test scripts:
 
-**PROBLEM:** Scripts rely on directory structure to match "$experiment_root/gzip".
-
 ```
 >>>>>>>>running test 17
 ../source/allfile -r ../inputs/testdir/subdir1  > ../outputs/test17 2>&1
