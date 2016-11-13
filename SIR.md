@@ -21,6 +21,8 @@
 
 Test suite generator needs to be adapted to take into account calls to test scripts:
 
+**Idea:** modify oracle/ and input/ directories to be read only, so we can prevent any accidental overwrites.
+
 ```
 >>>>>>>>running test 17
 ../source/allfile -r ../inputs/testdir/subdir1  > ../outputs/test17 2>&1
