@@ -24,6 +24,8 @@ Test suite generator needs to be adapted to take into account calls to test scri
 **PROBLEM:** Scripts rely on directory structure to match "$experiment_root/gzip".
 
 ```
+sed "s#\$experiment_root/gzip#/experiment#g" cleanup.sh
+
 echo ">>>>>>>>running test 27"
 ../source/allfile ../inputs/testdir/file15 -2  > ../outputs/test27 2>&1
 ../testplans.alt/testscripts/cpopt2.sh
