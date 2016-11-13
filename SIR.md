@@ -25,9 +25,13 @@ Test suite generator needs to be adapted to take into account calls to test scri
 
 ```
 # Fix test scripts
+cd testplans.alt/testscripts
 sed "s#\$experiment_root/gzip#/experiment#g" cleanup.sh
+rm *.old
 find . -name '*.sh' -exec sed -i 's#$experiment_root/gzip/#experiment/#g' "{}" \;
+```
 
+```
 echo ">>>>>>>>running test 27"
 ../source/allfile ../inputs/testdir/file15 -2  > ../outputs/test27 2>&1
 ../testplans.alt/testscripts/cpopt2.sh
