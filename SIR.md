@@ -24,10 +24,8 @@ Test suite generator needs to be adapted to take into account calls to test scri
 **PROBLEM:** Scripts rely on directory structure to match "$experiment_root/gzip".
 
 ```
-# Fix test scripts
-cd testplans.alt/testscripts
-rm *.old
-find . -name '*.sh' -exec sed -i 's#$experiment_root/gzip/#/experiment/#g' "{}" \;
+>>>>>>>>running test 10
+mv: cannot stat '/experiment/inputs/gzdir/file9': No such file or directory
 ```
 
 ```
