@@ -24,20 +24,26 @@ Test suite generator needs to be adapted to take into account calls to test scri
 **PROBLEM:** Scripts rely on directory structure to match "$experiment_root/gzip".
 
 ```
-echo ">>>>>>>>running test 10"
-../source/allfile ../inputs/gzdir/file9.z -d  > ../outputs/test10 2>&1
-../testplans.alt/testscripts/cpoptd.sh
+>>>>>>>>running test 17
+cp: cannot stat '/experiment/inputs/testdir/subdir1/file': No such file or directory
+>>>>>>>>running test 18
+cp: cannot stat '/experiment/inputs/testdir/subdir2/file': No such file or directory
+>>>>>>>>running test 19
+cp: cannot stat '/experiment/inputs/testdir/subdir3/file': No such file or directory
+>>>>>>>>running test 38
+./script.sh: 138: ./script.sh: cannot open ../inputs/testdir/2gbfile: No such file
+>>>>>>>>running test 52
 
->>>>>>>>running test 10
-mv: cannot stat '/experiment/inputs/gzdir/file9': No such file or directory
-```
+Run break control
 
-```
-echo ">>>>>>>>running test 27"
-../source/allfile ../inputs/testdir/file15 -2  > ../outputs/test27 2>&1
-../testplans.alt/testscripts/cpopt2.sh
+587
+587
+../testplans.alt/testscripts/breakscript.sh: 17: kill: No such process
 
->>>>>>>>running test 10
-mv: cannot stat '/experiment/gzip/inputs/gzdir/file9': No such file or directory
-../testplans.alt/testscripts/cpoptd.sh: line 5: /experiment/gzip/testplans.alt/testscripts/cleanup.sh: No such file or directory
+
+Exit break control!
+
+>>>>>>>>running test 55
+./script.sh: 190: ./script.sh: ../testplans.alt/testscripts/longfilename.sh: not found
+cp: cannot stat '/experiment/inputs/length/abcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcde': File name too long
 ```
