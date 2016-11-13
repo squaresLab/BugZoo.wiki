@@ -26,9 +26,8 @@ Test suite generator needs to be adapted to take into account calls to test scri
 ```
 # Fix test scripts
 cd testplans.alt/testscripts
-sed "s#\$experiment_root/gzip#/experiment#g" cleanup.sh
 rm *.old
-find . -name '*.sh' -exec sed -i 's#$experiment_root/gzip/#experiment/#g' "{}" \;
+find . -name '*.sh' -exec sed -i 's#$experiment_root/gzip/#/experiment/#g' "{}" \;
 ```
 
 ```
