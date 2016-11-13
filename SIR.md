@@ -15,3 +15,4 @@
 * **v2:** DG_2, DG_5, KP_1, KP_2, KP_3, KP_4, KP_5
 * **v3:** DG_1, DG_4, DG_5, DG_6, DG_7, DG_8, DG_9, DG_10, KP_1, KP_2, KP_3, KP_5, KP_6, KP_8, KP_9
 * **v4:** DG_2, DG_3, DG_4, DG_5, KP_1, KP_2, KP_3, KP_4, KP_5, KP_7, KP_8
+* **v5:** DG_1
