@@ -25,14 +25,27 @@ Test suite generator needs to be adapted to take into account calls to test scri
 
 ```
 >>>>>>>>running test 17
+../source/allfile -r ../inputs/testdir/subdir1  > ../outputs/test17 2>&1
+../testplans.alt/testscripts/cpoptr1.sh
 cp: cannot stat '/experiment/inputs/testdir/subdir1/file': No such file or directory
+
 >>>>>>>>running test 18
+../source/allfile ../inputs/testdir/subdir2 -r  > ../outputs/test18 2>&1
+../testplans.alt/testscripts/cpoptr.sh
 cp: cannot stat '/experiment/inputs/testdir/subdir2/file': No such file or directory
+
 >>>>>>>>running test 19
+../source/allfile --recurse ../inputs/testdir/subdir3  > ../outputs/test19 2>&1
+../testplans.alt/testscripts/cpoptr2.sh
 cp: cannot stat '/experiment/inputs/testdir/subdir3/file': No such file or directory
+
 >>>>>>>>running test 38
+../source/allfile < ../inputs/testdir/2gbfile > ../outputs/test38 2>&1
 ./script.sh: 138: ./script.sh: cannot open ../inputs/testdir/2gbfile: No such file
+
 >>>>>>>>running test 52
+../source/allfile ../inputs/testdir/binaryfile1  > ../outputs/test52 2>&1 &
+../testplans.alt/testscripts/breakscript.sh
 
 Run break control
 
@@ -44,6 +57,10 @@ Run break control
 Exit break control!
 
 >>>>>>>>running test 55
+../testplans.alt/testscripts/longfilename.sh
+../source/allfile ../inputs/length/abcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcde  > ../outputs/test55 2>&1
+../testplans.alt/testscripts/cplongname.sh
+
 ./script.sh: 190: ./script.sh: ../testplans.alt/testscripts/longfilename.sh: not found
 cp: cannot stat '/experiment/inputs/length/abcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcde': File name too long
 ```
